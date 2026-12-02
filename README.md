@@ -2,6 +2,11 @@
 
 You describe a Python program, and a team of AI agents plans it, writes it and reviews it. You can watch progress live, read the files, request revisions and download the result as a `.zip`.
 
+## Live Links
+
+- **Frontend:** [(https://ai-agents-sigma-puce.vercel.app/)](https://ai-agents-sigma-puce.vercel.app/)]
+- **Backend API:**[(https://ai-agents-production-dc8ec2e4.up.railway.app/docs)](https://ai-agents-production-dc8ec2e4.up.railway.app/docs)](Swagger docs at `/docs`)
+- 
 ## What it is for
 
 - Generating small Python programs (up to 10 files, under 30,000 characters each)
